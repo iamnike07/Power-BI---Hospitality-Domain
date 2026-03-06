@@ -38,7 +38,7 @@ Revenue,
 RevPAR,
 Occupancy %,
 ADR,
-DSRN, DBRN, DURN,
+DSRN(Daily sellable room nights), DBRN(daily booked room nights), DURN(daily utilised room nights),
 Realisation %, Cancellation %,
 Average Rating,
 This helps compare properties on a single screen.
